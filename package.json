@@ -1,0 +1,15 @@
+{
+  "name": "ts-testing-benchmark",
+  "private": true,
+  "version": "1.0.0",
+  "scripts": {
+    "test:vitest": "pnpm --filter runner-vitest test",
+    "test:bun": "pnpm --filter runner-bun test",
+    "test:playwright": "pnpm --filter runner-playwright test",
+    "test:all": "pnpm run test:vitest && pnpm run test:bun && pnpm run test:playwright",
+    "bench": "pnpm run test:all 2>&1 | tee benchmark-results.log"
+  },
+  "devDependencies": {
+    "typescript": "^5.4.0"
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "name": "@benchmark/shared-logic",
+  "version": "1.0.0",
+  "exports": {
+    "./math": "./src/math.ts",
+    "./string": "./src/string.ts"
+  }
+}

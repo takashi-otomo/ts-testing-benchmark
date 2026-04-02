@@ -1,0 +1,9 @@
+node_modules/
+dist/
+coverage/
+playwright-report/
+test-results/
+benchmark-results/*.json
+.cache/
+*.log
+.DS_Store

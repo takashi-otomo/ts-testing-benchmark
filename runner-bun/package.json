@@ -1,0 +1,11 @@
+{
+  "name": "runner-bun",
+  "version": "1.0.0",
+  "scripts": {
+    "test": "bun test",
+    "test:watch": "bun test --watch"
+  },
+  "dependencies": {
+    "@benchmark/shared-logic": "workspace:*"
+  }
+}

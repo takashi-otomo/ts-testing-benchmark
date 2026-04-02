@@ -1,0 +1,6 @@
+packages:
+  - "shared-logic"
+  - "shared-components"
+  - "runner-vitest"
+  - "runner-bun"
+  - "runner-playwright"

@@ -1,0 +1,10 @@
+{
+  "name": "@benchmark/shared-components",
+  "version": "1.0.0",
+  "exports": {
+    "./Button": "./src/Button.tsx"
+  },
+  "peerDependencies": {
+    "react": "^18.0.0"
+  }
+}

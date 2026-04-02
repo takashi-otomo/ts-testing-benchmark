@@ -1,0 +1,19 @@
+{
+  "name": "runner-playwright",
+  "version": "1.0.0",
+  "scripts": {
+    "test": "playwright test",
+    "test:ui": "playwright test --ui",
+    "test:headed": "playwright test --headed"
+  },
+  "dependencies": {
+    "@benchmark/shared-components": "workspace:*"
+  },
+  "devDependencies": {
+    "@playwright/experimental-ct-react": "^1.44.0",
+    "react": "^18.0.0",
+    "react-dom": "^18.0.0",
+    "typescript": "^5.4.0",
+    "vite": "^5.0.0"
+  }
+}

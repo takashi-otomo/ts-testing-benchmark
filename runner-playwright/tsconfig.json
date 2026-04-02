@@ -1,0 +1,7 @@
+{
+  "extends": "../tsconfig.base.json",
+  "compilerOptions": {
+    "types": ["@playwright/experimental-ct-react"]
+  },
+  "include": ["tests", "playwright.config.ts"]
+}
